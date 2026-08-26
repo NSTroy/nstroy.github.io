@@ -9,7 +9,9 @@ I’m grateful for rare experiences that have included:
 
 - 16 years at Apple helping evolve macOS’ [AppKit](https://developer.apple.com/documentation/appkit/) framework
 - a stint on the SpaceX [Starship](https://www.spacex.com/vehicles/starship/) team, developing flight software for the SuperHeavy booster
-- getting to create [TypeMetal](https://coherencelabs.com/typemetal/): a unique visual HTML editor and WordPress client for macOS
+- indie dev work creating apps I've wanted to have
+    - [TypeMetal](https://coherencelabs.com/typemetal/): a unique visual HTML editor and WordPress client for macOS
+	- [Tagboat](https://coherencelabs.com/tagboat/): a supercharged progress-tracking file tagging tool
 - some video game development a while back -- focusing on in-game realtime 3D rendering, adaptive animation, and building art production tools and preprocessing pipelines
 - getting my start with lots of low-level hacking on early PCs
 
@@ -27,7 +29,7 @@ I’m grateful for rare experiences that have included:
 - [about.me](https://about.me/troystephens)
 - [my GitHub: NSTroy](https://github.com/NSTroy)
 - [my work portfolio](/portfolio/): stuff I've done
-- [TypeMetal](https://coherencelabs.com/typemetal/) at [CoherenceLabs](https://coherencelabs.com)
+- [Tagboat](https://coherencelabs.com/tagboat/) and [TypeMetal](https://coherencelabs.com/typemetal/) at [CoherenceLabs](https://coherencelabs.com)
 - [my résumé](/resume/): where & when I've worked and studied
 - [my LinkedIn](https://www.linkedin.com/in/troystephens/)
 - [AbleUp](https://ableup.net): *Increase your abilities*

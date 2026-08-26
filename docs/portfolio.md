@@ -64,6 +64,10 @@ permalink: /portfolio/
 
 <p>TypeMetal 3’s development has entailed a move to Swift and TypeScript for most new code, and has expanded the scope of my work to encompass UIKit-based native iOS development.</p>
 
+<p>I'm also the author of <a href="https://coherencelabs.com/tagboat/">Tagboat</a> — an agile, progress-tracking file tagging app that supports consistent tagging workflow and makes Finder tags finally useful.</p>
+
+<a target="_blank" href="https://coherencelabs.com/tagboat/"><img src="https://coherencelabs.com/wp-content/uploads/2026/03/3-windows-2048x1480.jpg"></a>
+
 </section>
 
 
@@ -116,7 +120,7 @@ permalink: /portfolio/
 
 <h1>Technical Writing</h1>
 
-<p>I’ve developed carefully documented sample code, written detailed API proposals, and wrote <a target="_blank" href="https://coherencelabs.com/typemetal-additions/manual/">TypeMetal’s User Guide</a>.</p>
+<p>I’ve developed carefully documented sample code, written detailed API proposals, and wrote the User Guides for <a target="_blank" href="https://coherencelabs.com/typemetal-additions/manual/">TypeMetal</a> and <a target="_blank" href="https://coherencelabs.com/tagboat-additions/manual/">Tagboat</a>.</p>
 
 </section>
 
