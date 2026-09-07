@@ -19,7 +19,7 @@ I’m grateful for rare experiences that have included:
 
 - Share useful perspective that these experiences have brought me, along with a bit of code now and then.
 - Make sure that the most valuable lessons of the best programming and software systems I’ve had the opportunity to work with -- the things I've most enjoyed and been inspired by -- will be preserved and understood, and will live on in current and future systems.
-- Improve our ability to efficiently express and rapidly develop robust and useful software.
+- Improve our ability to efficiently express and rapidly develop robust and useful software.  Develop ways to leverage AI without sacrificing deep understanding and the robustness it underpins.
 - Improve the longevity of our most important work: Make code that's more portable and resilient to system changes. Build software of enduring use and value.
 - Build decentralized systems that support data independence and personal sovereignty, and serve the individual purposes of maximally resilient and independent people.
 - Leverage well-designed automation to speed development cycles and improve our reach.
@@ -34,5 +34,5 @@ I’m grateful for rare experiences that have included:
 - [my LinkedIn](https://www.linkedin.com/in/troystephens/)
 - [AbleUp](https://ableup.net): *Increase your abilities*
 - [@heytroy](https://x.com/@heytroy) and [@CoherenceLabs](https://x.com/CoherenceLabs) on X
-- [CoherenceLabs](https://www.youtube.com/@CoherenceLabs) on YouTube
+- [CoherenceLabs](https://www.youtube.com/@CoherenceLabs) and [The Clear Engineer](https://www.youtube.com/@ClearEngineerX) on YouTube
 - The [No Fear Pioneer](https://podcasts.apple.com/us/podcast/the-no-fear-pioneer/id589040247) podcast

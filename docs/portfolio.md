@@ -32,9 +32,9 @@ permalink: /portfolio/
 
 <h1>Mission-Critical Flight Software</h1>
 
-<img src="/images/Starship-First-Orbital-liftoff-2023-04-20.jpg" />
+<img src="/images/Starship-Flight13-SuperHeavyB20-tower-ascent.jpg" />
 
-<p>As a SpaceX engineer, I contributed to flight control software that <a target="_blank" href="https://youtu.be/_krgcofiM6M">flew</a> on the <a target="_blank" href="https://www.spacex.com/vehicles/starship/">Starship</a> project’s SuperHeavy booster on April 20, 2023. Working with an incredibly talented team, I assisted with sensor interfacing and Guidance, Navigation, and Control (GNC), working in C++ and a Python-based scripting language.</p>
+<p>As a SpaceX engineer, I helped author the realtime flight control software that pilots the <a target="_blank" href="https://www.spacex.com/vehicles/starship/">Starship</a> project’s colossal SuperHeavy booster. Working with an incredibly talented team, I assisted with sensor interfacing and Guidance, Navigation, and Control (GNC) in a parallelized, fault-tolerant, mission-critical embedded environment. The chance to work on this tremendously significant, visionary project to expand human presence beyond Earth was a deeply meaningful and cherished opportunity to me, and is an experience I treasure and am profoundly grateful for.</p>
 
 </section>
 
@@ -58,7 +58,7 @@ permalink: /portfolio/
 
 <p>I designed and developed <a title="Coherence Labs: TypeMetal" href="https://coherencelabs.com/typemetal/">TypeMetal</a> — Coherence Labs’ groundbreaking semantic HTML editor and WordPress client for macOS. Working solo, I produced an editor that one reviewer <a target="_blank" href="https://coherencelabs.com/typemetal/">described</a> as “objectively superior to Dreamweaver’s Design view in every imaginable way.”</p>
 
-<p>TypeMetal’s unique engine combines a directly editable CSS-styled view with an efficient keyboard interface and precise control over generating sparse, streamlined, modern HTML that greatly exceeds expectations for a visual web content editor. TypeMetal’s editing engine relies heavily on careful, undoable DOM tree manipulation.</p>
+<p>TypeMetal’s unique engine combines a directly editable CSS-styled view with an efficient keyboard interface and precise control over generating sparse, streamlined, modern HTML that greatly exceeds expectations for a visual web content editor. TypeMetal’s editing engine relies heavily on careful, undoable DOM tree manipulation. I’ve used it to author comprehensive User Guides for both <a target="_blank" href="https://coherencelabs.com/tagboat-additions/manual/">Tagboat</a> and <a target="_blank" href="https://coherencelabs.com/typemetal-additions/manual/">TypeMetal</a> itself, that are available both online and as in-app Help.</p>
 
 <p>In the course of creating and deploying TypeMetal to Apple’s <a target="_blank" href="https://apps.apple.com/us/app/typemetal/id647212021?mt=12">Mac App Store</a>, I’ve built experience with App Store requirements, the submission/review process, and how to get things done from the outside. I’ve also leveraged my Apple platform expertise to help 3rd party apps like <a target="_blank" href="https://www.git-tower.com">Tower</a> add <a target="_blank" href="https://www.git-tower.com/blog/tower-mac-10/">new features and enhancements</a>.</p>
 
@@ -140,7 +140,7 @@ permalink: /portfolio/
 
 <h1>Video and Audio Production</h1>
 
-<p>I’ve done writing and basic video and audio content production for <a target="_blank" href="https://www.youtube.com/@CoherenceLabs">CoherenceLabs’ YouTube channel</a> and <a target="_blank" href="https://podcasts.apple.com/us/podcast/the-no-fear-pioneer/id589040247">The No Fear Pioneer</a> podcast, acquiring new skills and learning what I need to know as I go.</p>
+<p>I’ve done writing and basic video and audio content production for <a target="_blank" href="https://www.youtube.com/@CoherenceLabs">CoherenceLabs’ YouTube channel</a> and <a target="_blank" href="https://podcasts.apple.com/us/podcast/the-no-fear-pioneer/id589040247">The No Fear Pioneer</a> podcast, acquiring new skills and learning what I need to know as I go.  Subscribe to <a href="https://www.youtube.com/@ClearEngineerX">The Clear Engineer</a> for new content yet to come!</p>
 
 </section>
 
@@ -150,6 +150,6 @@ permalink: /portfolio/
 
 <h1>Next Frontiers</h1>
 
-<p>In hand with my passion for next physical frontiers, I’m strongly interested in new virtual frontiers in decentralized finance and blockchain commerce, and their potential to support self-sovereignty and censorship-resistant communication. I’m actively absorbing knowledge about related systems and technologies, including Bitcoin, Ethereum, Avalanche, Rust, and Go, and would welcome the opportunity to work more deeply in these areas. I’ve also begun leveraging TypeScript to refactor TypeMetal’s DOM tree editing engine for broader portability.</p>
+<p>As rapidly advancing LLMs transform our means of building software, I’m seeking ways to leverage their strong suits while maintaing the deep understanding that I think is still crucial to our long-term success in building robust and dependable systems.</p>
 
 </section>
