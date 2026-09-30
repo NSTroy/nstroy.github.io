@@ -140,7 +140,7 @@ permalink: /portfolio/
 
 <h1>Video and Audio Production</h1>
 
-<p>I’ve done writing and basic video and audio content production for <a target="_blank" href="https://www.youtube.com/@CoherenceLabs">CoherenceLabs’ YouTube channel</a> and <a target="_blank" href="https://podcasts.apple.com/us/podcast/the-no-fear-pioneer/id589040247">The No Fear Pioneer</a> podcast, acquiring new skills and learning what I need to know as I go.  Subscribe to <a href="https://www.youtube.com/@ClearEngineerX">The Clear Engineer</a> for new content yet to come!</p>
+<p>I’ve done writing and basic video and audio content production for <a target="_blank" href="https://www.youtube.com/@ClearEngineerX">The Clear Engineer</a>, <a target="_blank" href="https://www.youtube.com/@CoherenceLabs">CoherenceLabs’ YouTube channel</a>, and <a target="_blank" href="https://podcasts.apple.com/us/podcast/the-no-fear-pioneer/id589040247">The No Fear Pioneer</a> podcast, acquiring new skills and learning what I need to know as I go.  Subscribe to <a href="https://www.youtube.com/@ClearEngineerX">The Clear Engineer</a> for new content yet to come!</p>
 
 </section>
 
@@ -150,6 +150,6 @@ permalink: /portfolio/
 
 <h1>Next Frontiers</h1>
 
-<p>As rapidly advancing LLMs transform our means of building software, I’m seeking ways to leverage their strong suits while maintaing the deep understanding that I think is still crucial to our long-term success in building robust and dependable systems.</p>
+<p>As rapidly advancing LLMs transform our means of building software, I’m seeking ways to leverage their strong suits while <a target="_blank" href="https://youtu.be/O0EF6BZ7kOc">maintaining the deep understanding</a> that I think is still crucial to our long-term success in building robust and dependable systems.</p>
 
 </section>
